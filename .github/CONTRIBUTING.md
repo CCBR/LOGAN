@@ -93,7 +93,8 @@ Edit the code, write and run tests, and update the documentation as needed.
 Changes to the **python package** code will also need unit tests to demonstrate
 that the changes work as intended.
 We write unit tests with pytest and store them in the `tests/` subdirectory.
-Run the tests with `python -m pytest`.
+Run `pip install '.[test]'` before running `python -m pytest`.
+Use a non-editable install so the packaging tests check installed files rather than the checkout.
 
 If you change the **workflow**, please run the workflow with the test profile
 and make sure your new feature or bug fix works as intended.
