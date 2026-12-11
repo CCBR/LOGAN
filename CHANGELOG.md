@@ -1,3 +1,5 @@
+## LOGAN development version
+
 ## LOGAN 0.4.2
 
 - Keep bundled Python scripts executable after installing LOGAN with `pip`. (#129, @kelly-sovacool)
