@@ -34,6 +34,6 @@ identifiers:
   - description: Archived snapshots of all versions
     type: doi
     value: 10.5281/zenodo.14907169
-version: v0.4.2
-date-released: "2026-12-11"
+version: v0.4.3
+date-released: "2026-12-14"
 doi: 10.5281/zenodo.14907169

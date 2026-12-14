@@ -1,5 +1,7 @@
 ## LOGAN development version
 
+## LOGAN 0.4.3
+
 - Keep `nextflow inspect` JSON parseable by skipping Spooker during inspection. (#135, @kelly-sovacool)
 - Define the FFPE container so `sobdetect` workflows can run. (#136, @kelly-sovacool)
 
