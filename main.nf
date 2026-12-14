@@ -33,18 +33,17 @@ include {INPUT_TONLY; INPUT_TONLY_BAM;
     VC_TONLY; SV_TONLY; CNVmouse_tonly;  CNVhuman_tonly; CNVhuman_novc_tonly;
     QC_TONLY; QC_TONLY_BAM} from "./subworkflows/local/workflows_tonly.nf"
 
-
-workflow.onComplete {
-    if (!workflow.stubRun && !workflow.commandLine.contains('-preview')) {
-        def message = Utils.spooker(workflow)
-        if (message) {
-            println message
-        }
-    }
-}
-
 //All Workflows
 workflow {
+    workflow.onComplete = {
+        if (!workflow.stubRun && !workflow.commandLine.contains('-preview')) {
+            def message = Utils.spooker(workflow)
+            if (message) {
+                println message
+            }
+        }
+    }
+
     //Tumor-Normal FASTQ
     if ([params.fastq_input,params.fastq_file_input].any() && params.sample_sheet){
         println "Tumor-Normal FASTQ"
