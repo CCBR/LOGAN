@@ -1,5 +1,7 @@
 ## LOGAN development version
 
+- Define the FFPE container so `sobdetect` workflows can run. (#136, @kelly-sovacool)
+
 ## LOGAN 0.4.2
 
 - Keep bundled Python scripts executable after installing LOGAN with `pip`. (#129, @kelly-sovacool)
