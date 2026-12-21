@@ -1,5 +1,7 @@
 ## LOGAN development version
 
+- Switch migrated pipeline containers to their published Dockers2 `nciccbr` tags and remove the redundant local recipes. (#139, @kelly-sovacool)
+
 ## LOGAN 0.4.3
 
 - Keep `nextflow inspect` JSON parseable by skipping Spooker during inspection. (#135, @kelly-sovacool)
